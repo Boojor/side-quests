@@ -1,0 +1,23 @@
+{
+  "skill_name": "video-to-screenshot-doc",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I've got a recording of our product call at ~/Videos/product-demo.mp4. Extract everything that talks about UI fixes into a Word doc: for each thing they discuss, grab a screenshot of what was on screen and put the transcript next to it.",
+      "expected_output": "A .docx with one entry per distinct UI-fix discussion span found by meaning in the transcript (not just the keyword 'UI'). Each entry: timestamp heading, a clean still of what was on screen during that span, and the relevant transcript text. Adjacent mentions merged; separate fixes get separate frames.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "/video-to-screenshot-doc ~/Videos/onboarding-review.mov capture every screen where the sign-up flow is visible plus any slide with numbers on it",
+      "expected_output": "A .docx covering the sign-up flow screens and numeric slides, each frame matched to its surrounding dialogue. Frames in chronological order, clean (non-transition) stills.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Can you screenshot the key screens from this sales call and match them to the transcript? It's the file on my desktop, sales-walkthrough.mp4. I mainly care about the product screens they actually demoed.",
+      "expected_output": "A frame document focused on the demoed product screens (not idle or webcam moments), each with timestamp, still image, and the words spoken around it. Clear report of frame count and timestamp range.",
+      "files": []
+    }
+  ]
+}
